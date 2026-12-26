@@ -11,3 +11,24 @@ document.querySelectorAll(".nav a").forEach(link => {
   });
 });
 document.getElementById("year").textContent = new Date().getFullYear();
+
+const certificateDialog = document.getElementById("certificate-dialog");
+const certificateDialogImage = certificateDialog.querySelector(".certificate-dialog-image");
+const certificateDialogClose = certificateDialog.querySelector(".certificate-dialog-close");
+
+document.querySelectorAll(".certificate-preview").forEach(preview => {
+  preview.addEventListener("click", event => {
+    event.preventDefault();
+    const image = preview.querySelector("img");
+    certificateDialogImage.src = preview.href;
+    certificateDialogImage.alt = image.alt;
+    certificateDialog.showModal();
+  });
+});
+
+certificateDialogClose.addEventListener("click", () => certificateDialog.close());
+certificateDialog.addEventListener("click", event => {
+  if (event.target === certificateDialog) {
+    certificateDialog.close();
+  }
+});
