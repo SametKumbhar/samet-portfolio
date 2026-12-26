@@ -21,12 +21,12 @@ const workflowStages = [
   {
     key: "code",
     label: "Code",
-    markup: '<span class="workflow-code"><i></i><i></i><i></i></span>'
+    markup: '<span class="workflow-code"><i></i><i></i><i></i><b></b></span>'
   },
   {
     key: "build",
     label: "Build",
-    markup: '<span class="workflow-build">⚙</span>'
+    markup: '<span class="workflow-build"><i>⚙</i><i>⚙</i></span>'
   },
   {
     key: "test",
