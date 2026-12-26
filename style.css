@@ -20,10 +20,10 @@
 @media(max-width:900px){.education-layout{grid-template-columns:1fr}.certificate-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:620px){.certificate-grid{grid-template-columns:1fr}.certificates-panel{padding:20px}}
 .hero-copy{min-width:0}
-.position-runner{display:flex;align-items:center;width:100%;max-width:610px;height:92px;margin-top:14px;overflow:hidden}
-.position-orb{position:relative;flex:0 0 92px;height:92px;margin-right:10px}
+.position-runner{display:flex;align-items:center;width:100%;max-width:610px;height:102px;margin-top:14px;overflow:hidden}
+.position-orb{position:relative;flex:0 0 102px;height:102px;margin-right:10px;transform:translateX(-16px)}
 .position-orb::before{content:"";position:absolute;inset:7px;border:0;border-radius:50%;animation:position-orb-roll 2.8s linear infinite}
-.position-orb-core{position:absolute;inset:8px;display:grid;place-content:center;gap:2px;border:0;border-radius:50%;background:#071222;animation:position-orb-bounce 1.2s ease-in-out infinite alternate;text-align:center}
+.position-orb-core{position:absolute;inset:8px;display:grid;place-content:center;gap:2px;border:0;border-radius:50%;background:transparent;animation:position-orb-bounce 1.2s ease-in-out infinite alternate;text-align:center}
 .position-orb-icon{font-size:28px;line-height:1;color:#fff;text-shadow:0 0 10px rgba(97,197,255,.75)}
 .position-orb-stage{font:700 7px/1 "DM Sans",sans-serif;letter-spacing:.15px;color:#8be9e1;white-space:nowrap}
 .workflow-meet{display:grid;place-items:center;width:34px;height:22px;font-size:21px;font-weight:400;line-height:1;filter:drop-shadow(0 0 5px rgba(97,197,255,.4));animation:meet-shake 1.25s ease-in-out infinite}
@@ -57,11 +57,11 @@
 @keyframes cloud-pulse{0%,100%{transform:scale(.92);filter:drop-shadow(0 0 0 rgba(97,197,255,0))}50%{transform:scale(1.08);filter:drop-shadow(0 0 6px rgba(97,197,255,.8))}}
 @keyframes rocket-launch{0%{transform:translate(-3px,5px) rotate(-8deg);opacity:.5}45%,100%{transform:translate(3px,-5px) rotate(5deg);opacity:1}}
 @keyframes result-star{0%,100%{transform:scale(.88) rotate(-8deg)}50%{transform:scale(1.13) rotate(8deg)}}
-@media(max-width:620px){.position-runner{height:86px;margin-top:12px}.position-orb{flex-basis:86px;height:86px;margin-right:8px}.position-window{height:44px;padding:5px 0}.position-group span{height:32px;padding:0 12px;font-size:11px}}
-@media(prefers-reduced-motion:reduce){.position-orb::before,.position-orb-core,.workflow-meet,.workflow-code i,.workflow-code b,.workflow-build,.workflow-test path,.workflow-cloud,.workflow-rocket,.workflow-star{animation:none}}
+@media(max-width:620px){.position-runner{height:96px;margin-top:12px}.position-orb{flex-basis:96px;height:96px;margin-right:8px;transform:translateX(-12px)}.position-window{height:44px;padding:5px 0}.position-group span{height:32px;padding:0 12px;font-size:11px}}
+@media(prefers-reduced-motion:reduce){.position-orb::before,.position-orb-core{animation:none}}
 .hero{padding-top:40px}
 @media(max-width:620px){.hero{padding-top:40px}}
 html,body{max-width:100%;overflow-x:hidden}
 .hero-copy,.hero-visual{min-width:0}
 @media(max-width:620px){.hero{width:100%;min-width:0}.hero-copy{width:100%;max-width:100%}.hero-visual{overflow:hidden}.position-runner{max-width:100%}.position-orb{flex-shrink:0}}
-@media(max-width:360px){.position-runner{height:86px}.position-orb{flex-basis:86px;height:86px}.position-group span{padding:0 10px}.hero h1{font-size:44px}}
+@media(max-width:360px){.position-runner{height:96px}.position-orb{flex-basis:96px;height:96px}.position-group span{padding:0 10px}.hero h1{font-size:44px}}
